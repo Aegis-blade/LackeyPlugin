@@ -1,10 +1,10 @@
 <uninstall>
 
-<dateYYMMDD>261209</dateYYMMDD>
-<removepath>sets/setimages/B05</removepath>
-<removepath>sets/setimages/B21</removepath>
-<removepath>sets/setimages/B22</removepath>
-<removepath>sets/setimages/P22</removepath>
-<removepath>sets/setimages/P21</removepath>
+<dateYYMMDD>261210</dateYYMMDD>
+<removepath>sets/setimages/B05/</removepath>
+<removepath>sets/setimages/B21/</removepath>
+<removepath>sets/setimages/B22/</removepath>
+<removepath>sets/setimages/P22/</removepath>
+<removepath>sets/setimages/P21/</removepath>
 
 </uninstall>
