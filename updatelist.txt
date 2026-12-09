@@ -1,13 +1,12 @@
-CipherCustoms	08-12-26
-plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	33336
+CipherCustoms	09-12-26
+plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	33386
 plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
 plugins/CipherCustoms/plugininfo.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/plugininfo.txt	341791
-plugins/CipherCustoms/uninstall.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/uninstall.txt	9734
+plugins/CipherCustoms/uninstall.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/uninstall.txt	25282
 plugins/CipherCustoms/defaultchat.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/defaultchat.txt	14975
-plugins/CipherCustoms/sets/cardback.jpg	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/cardback.jpg	-149634
-plugins/CipherCustoms/sets/custom-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/custom-cards.txt	41189461
-plugins/CipherCustoms/sets/official-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/official-cards.txt	99373035
-plugins/CipherCustoms/sets/specials-tokens.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/specials-tokens.txt	504974
+plugins/CipherCustoms/sets/custom-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/custom-cards.txt	41465688
+plugins/CipherCustoms/sets/official-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/official-cards.txt	19406
+plugins/CipherCustoms/sets/specials-tokens.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/specials-tokens.txt	531473
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	617524
 
 plugins/CipherCustoms/decks/1_War_of_Shadows_Starter.dek	https://dl.dropboxusercontent.com/s/8zsve09eyozs03q/1_War_of_Shadows_Starter.dek	376788
@@ -47,6 +46,7 @@ plugins/CipherCustoms/packs/B19.png	https://dl.dropboxusercontent.com/s/p1kqhxbm
 plugins/CipherCustoms/packs/B20.png	https://dl.dropboxusercontent.com/s/zp3kgwio28sacp4/B20.png	5505231
 plugins/CipherCustoms/packs/B21.png	https://dl.dropboxusercontent.com/s/vllvqewettcv3h0/B21.png	5670337
 plugins/CipherCustoms/packs/B22.png	https://dl.dropboxusercontent.com/s/3riww9ekcpzbnuh/B22.png	5643755
+plugins/CipherCustoms/sets/cardback.jpg	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/cardback.jpg	-149634
 
 images/backgrounds/defaultbackground.jpg	https://dl.dropboxusercontent.com/s/g1vfzlulouzblg6/defaultbackground.jpg	-1136987
 images/backgrounds/8PlayerArenaMat.png	https://dl.dropboxusercontent.com/s/2a9jn0vwzku3w3o/8PlayerArenaMat.png	-919386

@@ -4,6 +4,6 @@
 <quality>HIGH</quality>
 <versionurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt</versionurl>
 <updateurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/updatelist.txt</updateurl>
-<message>picture testing</message>
+<message>picture testing2</message>
 
 </version>
