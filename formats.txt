@@ -292,4 +292,8 @@
 	<set>BS02</set>
 </format>
 
+<format><label>BotSets</label>
+	<set>BB01</set>
+</format>
+
 </formatdefinitions>

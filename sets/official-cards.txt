@@ -1,4 +1,4 @@
-Name	Set	Imagefile	Color	Rarity	Cost	Class	Type	Range	Attack	Support	Skill#1	Skill#2	Skill#3	Skill#4	
+Name	Set	Imagefile	Color	Rarity	Cost	Class	Type	Range	Attack	Support	Skill#1	Skill#2	Skill#3	Skill#4
 Marth, Savior of His Realm	B01	B01-001SR_SAMPLE	Red	SR	5(4)	Lodestar	Male/Sword	1	70	20	Hero's Paean |ACT|  [Flip 3 Bonds face-down, Send 1 "Marth" from your hand to the Retreat Area] Until the end of your opponent’s next turn, all allies gain +30 attack.	Falchion |CONT| If this unit is attacking a <Dragon>, this unit gains +20 attack.	-	-	
 Marth, Savior of His Realm+	B01	B01-001SRplus_SAMPLE	Red	SR+	5(4)	Lodestar	Male/Sword	1	70	20	Hero's Paean |ACT|  [Flip 3 Bonds face-down, Send 1 "Marth" from your hand to the Retreat Area] Until the end of your opponent’s next turn, all allies gain +30 attack.	Falchion |CONT| If this unit is attacking a <Dragon>, this unit gains +20 attack.	-	-	
 Marth, Prince of a Fallen Land	B01	B01-002N_SAMPLE	Red	N	2	Lord	Male/Sword	1	50	20	Hero's Disposition |CONT| If you have 2 or more other <Red> allies, this unit gains +10 attack.	-	-	-	

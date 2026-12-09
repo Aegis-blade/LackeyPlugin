@@ -1,4 +1,4 @@
-Name	Set	Imagefile	Color	Rarity	Cost	Class	Type	Range	Attack	Support	Skill#1	Skill#2	Skill#3	Skill#4	
+Name	Set	Imagefile	Color	Rarity	Cost	Class	Type	Range	Attack	Support	Skill#1	Skill#2	Skill#3	Skill#4
 Emma, Apprentice Gamer	USO	USO-001	White	HN	4(1)	Falcon Knight	Female/Lance/Flier/Beast	1	60	30	Reset |ACT| [Flip 1 Bond face-down] Both players return all cards to their Decks. Afterwards, restart the game from the point of choosing your Main Characters. 	"April Fools!" |SPEC| You can have a maximum of 0 copies of this card in your Deck.	-	-	
 Emma, Sprightly Player	USO	USO-002	White	HN	4(1)	Kinshi Knight	Female/Bow/Flier/Beast	2	50	30	Phoenix Mode |CONT| When this card is destroyed, add this card to your hand instead of sending it to the Retreat Area.	"Oh! That was a Kinshi, not a Phoenix!" |SPEC| This card may only be used if the date is 1st April 2017.	-	-	
 Shade, Retro Game Fan	USO	USO-003	Black	HN	4(1)	Sorcerer	Female/Tome	1-2	60	20	Classic Mode |CONT| When this unit is destroyed, remove it from the game. This card cannot be used again.	Backup Cartridge |SPEC| This card may only be used until the year 1995 or thereabouts.	-	-	
