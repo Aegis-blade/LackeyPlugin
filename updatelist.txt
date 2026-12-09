@@ -55,4 +55,4 @@ images/zonebackgrounds/DeckArea2.png	https://dl.dropboxusercontent.com/s/o771qh0
 images/zonebackgrounds/DeckArea3.png	https://dl.dropboxusercontent.com/s/zg6qat3bybk2v10/DeckArea3.png	-132961
 
 CardGeneralURLs:
-https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/
+https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/setimages/
