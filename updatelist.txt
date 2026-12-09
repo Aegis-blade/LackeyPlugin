@@ -11,7 +11,7 @@ plugins/CipherCustoms/sets/cardback.jpg	https://raw.githubusercontent.com/Aegis-
 plugins/CipherCustoms/sets/custom-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/custom-cards.txt	41094616
 plugins/CipherCustoms/sets/official-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/official-cards.txt	99178228
 plugins/CipherCustoms/sets/specials-tokens.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/specials-tokens.txt	504983
-plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611188
+
 
 plugins/CipherCustoms/decks/1_War_of_Shadows_Starter.dek	https://dl.dropboxusercontent.com/s/8zsve09eyozs03q/1_War_of_Shadows_Starter.dek	376788
 plugins/CipherCustoms/decks/2_Awakening_Starter.dek	https://dl.dropboxusercontent.com/s/6opm22ydt9zjou6/2_Awakening_Starter.dek	389591
