@@ -1,4 +1,4 @@
-CipherCustoms	26-12-08
+CipherCustoms	08-12-26
 plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	33336
 plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
 plugins/CipherCustoms/plugininfo.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/plugininfo.txt	341791
