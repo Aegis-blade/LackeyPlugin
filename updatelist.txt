@@ -3,9 +3,6 @@ plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/
 plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	344102
 plugins/CipherCustoms/plugininfo.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/plugininfo.txt	341791
 plugins/CipherCustoms/uninstall.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/uninstall.txt	9734
-plugins/CipherCustoms/CardImageURLs1.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/CardImageURLs1.txt	493194
-plugins/CipherCustoms/CardImageURLs2.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/CardImageURLs2.txt	10123087
-plugins/CipherCustoms/CardImageURLs3.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/CardImageURLs3.txt	30820596
 plugins/CipherCustoms/defaultchat.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/defaultchat.txt	14975
 plugins/CipherCustoms/sets/cardback.jpg	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/cardback.jpg	-149634
 plugins/CipherCustoms/sets/custom-cards.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/custom-cards.txt	41094616
