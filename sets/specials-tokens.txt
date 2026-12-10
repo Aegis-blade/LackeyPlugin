@@ -9,9 +9,18 @@ Niamh, Researcher Out of a Job	USO	USO/USO_Niamh	Colorless	epic	4(1)	Chaos NEET	
 Pack Battles: Special Bond Card All-Out Advance	PBK	PBK/PBK-008	All	-	-	-	-	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
 Pack Battles #2: Special Bond Card All-Out Advance	PBK	PBK/PBK-009	All	-	-	-	-	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
 
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-000	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-001	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-002	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-003	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-004	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-005	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-006	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-007	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
 Pack Battles: Main Character Marker Card	PBM	PBM/PBM-008	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
-Pack Battles #2: Main Character Marker Card	PBM	PBM/PBM-009	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
-Pack Battles #3: Main Character Marker Card	PBM	PBM/PBM-010	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-009	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-010	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+Pack Battles: Main Character Marker Card	PBM	PBM/PBM-011	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
 
 Dynamite Orb 1	Dynamite	Dynamite/DynamiteOrb1	-	-	-	-	-	-	-	-	Draw 6 cards.	-	-	-	
 Dynamite Orb 2	Dynamite	Dynamite/DynamiteOrb2	-	-	-	-	-	-	-	-	Read your Main Character's quote in their voice.	-	-	-	
@@ -39,18 +48,18 @@ LynToken	Token	Token/LynToken	Token				Token
 MamuiToken	Token	Token/MamuiToken	Token				Token
 MarthToken	Token	Token/MarthToken	Token				Token
 
-PBM-000	Token	Token/PBM-000	Token				Token
-PBM-001	Token	Token/PBM-001	Token				Token
-PBM-002	Token	Token/PBM-002	Token				Token
-PBM-003	Token	Token/PBM-003	Token				Token
-PBM-004	Token	Token/PBM-004	Token				Token
-PBM-005	Token	Token/PBM-005	Token				Token
-PBM-006	Token	Token/PBM-006	Token				Token
-PBM-007	Token	Token/PBM-007	Token				Token
-PBM-008	Token	Token/PBM-008	Token				Token
+PBM-000	PBM	PBM/PBM-000	Token				Token
+PBM-001	PBM	PBM/PBM-001	Token				Token
+PBM-002	PBM	PBM/PBM-002	Token				Token
+PBM-003	PBM	PBM/PBM-003	Token				Token
+PBM-004	PBM	PBM/PBM-004	Token				Token
+PBM-005	PBM	PBM/PBM-005	Token				Token
+PBM-006	PBM	PBM/PBM-006	Token				Token
+PBM-007	PBM	PBM/PBM-007	Token				Token
+PBM-008	PBM	PBM/PBM-008	Token				Token
 PBM-009	PBM	PBM/PBM-009	Token				Token
 PBM-010	PBM	PBM/PBM-010	Token				Token
-PBM-011	PBM	PBM/PBM-008	Token				Token
+PBM-011	PBM	PBM/PBM-011	Token				Token
 
 Pack Battles: Special Bond Card All-Out Advance	PBK	PBK/PBK-008	All	-	-	-	Token	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
 Pack Battles #2: Special Bond Card All-Out Advance	PBK	PBK/PBK-009	All	-	-	-	Token	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
