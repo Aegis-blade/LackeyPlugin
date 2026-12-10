@@ -1,6 +1,6 @@
 <version>
 
-<lastupdateYYMMDD>261211</lastupdateYYMMDD>
+<lastupdateYYMMDD>261212</lastupdateYYMMDD>
 
 <versionurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt</versionurl>
 
