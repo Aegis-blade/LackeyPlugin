@@ -76,3 +76,10 @@ TikiToken	Token	Token/TikiToken	Token				Token
 TMSToken	Token	Token/TMSToken	Token				Token
 WhiteToken	Token	Token/WhiteToken	Token				Token
 YellowToken	Token	Token/YellowToken	Token				Token
+
+
+Flier1	Token	Token/1Flier	Token				Token
+Flier2	Token	Token/2Flier	Token				Token
+Flier3	Token	Token/3Flier	Token				Token
+Flier4	Token	Token/4Flier	Token				Token
+Flier5	Token	Token/5Flier	Token				Token
