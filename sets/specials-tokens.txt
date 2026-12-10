@@ -5,16 +5,20 @@ Shade, Retro Game Fan	USO	USO/USO-003	Black	HN	4(1)	Sorcerer	Female/Tome	1-2	60	
 Shade, Dreams of Being a Top Idol?	USO	USO/USO-004	Colorless	HN	4(1)	Idol	Female/Tome	1-2	X	20	"Thank you, everybody!" |CONT| This unit's attack is calculated as the total number of non-"Shade" allies x 100.	Grand Stage of Dreams |SPEC| You may only use this card if you are at home sleeping.	-	-	
 Shade, Surpasser of the Super Rare?	USO	USO/USO-005	Colorless	UR+	4(1)	Miracle Heroine	Female/Sword/Flier/Dragon	Infinite	100	30	Hyper-Super-Ultra-Rare Power! |ACT| [Flip 1 Bond face-down] Until the end of the turn, this unit gains x10000000000 attack.	Power of the Creator |SPEC| This card may only be used by the Producer of "Fire Emblem Cipher".	-	-	
 Niamh, Researcher Out of a Job	USO	USO/USO_Niamh	Colorless	epic	4(1)	Chaos NEET	Female/Sword	1	70	10	"Strategy in Which Both Sides Are Given Into the Chaos, Thereby Switching the Positions of Enemy Combatants, Causing A Great Deal of Confusion But Ultimately Accomplishing Nothing" |ACT| [Once Per Turn] Switch which side of the field you and your opponent place cards. (You place cards in front of your opponent, and vice-versa).	"Data Analysis Complete: I Am Still In Need of Employment" |SPEC| You may only play this card if Fire Emblem Cipher is an actively supported trading card game.  [By a company, not by a bunch of NERDS]	-	-
+
 Pack Battles: Special Bond Card All-Out Advance	PBK	PBK/PBK-008	All	-	-	-	-	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
 Pack Battles #2: Special Bond Card All-Out Advance	PBK	PBK/PBK-009	All	-	-	-	-	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
+
 Pack Battles: Main Character Marker Card	PBM	PBM/PBM-008	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
 Pack Battles #2: Main Character Marker Card	PBM	PBM/PBM-009	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
 Pack Battles #3: Main Character Marker Card	PBM	PBM/PBM-010	Colorless	-	-	-	-	1	40	0	|CONT| You can stack 1 card from your hand, with any unit name of your choice, on top of this unit to Level Up it.	-	-	This card is only usable in Pack Battles. If this card is removed from the Battlefield, remove it from the game.	
+
 Dynamite Orb 1	Dynamite	Dynamite/DynamiteOrb1	-	-	-	-	-	-	-	-	Draw 6 cards.	-	-	-	
 Dynamite Orb 2	Dynamite	Dynamite/DynamiteOrb2	-	-	-	-	-	-	-	-	Read your Main Character's quote in their voice.	-	-	-	
 Dynamite Orb 3	Dynamite	Dynamite/DynamiteOrb3	-	-	-	-	-	-	-	-	Game Over	-	-	-	
 Dynamite Orb 4	Dynamite	Dynamite/DynamiteOrb4	-	-	-	-	-	-	-	-	Destroy all non-Main Character enemies.	-	-	-	
 Dynamite Orb 5	Dynamite	Dynamite/DynamiteOrb5	-	-	-	-	-	-	-	-	Draw 3 cards.	-	-	-	
+
 AlmToken	Token	Token/AlmToken	Token				Token
 BlackToken	Token	Token/BlackToken	Token				Token
 BlueToken	Token	Token/BlueToken	Token				Token
@@ -34,6 +38,7 @@ ItsukiToken	Token	Token/ItsukiToken	Token				Token
 LynToken	Token	Token/LynToken	Token				Token
 MamuiToken	Token	Token/MamuiToken	Token				Token
 MarthToken	Token	Token/MarthToken	Token				Token
+
 PBM-000	Token	Token/PBM-000	Token				Token
 PBM-001	Token	Token/PBM-001	Token				Token
 PBM-002	Token	Token/PBM-002	Token				Token
@@ -43,6 +48,13 @@ PBM-005	Token	Token/PBM-005	Token				Token
 PBM-006	Token	Token/PBM-006	Token				Token
 PBM-007	Token	Token/PBM-007	Token				Token
 PBM-008	Token	Token/PBM-008	Token				Token
+PBM-009	PBM	PBM/PBM-009	Token				Token
+PBM-010	PBM	PBM/PBM-010	Token				Token
+PBM-011	PBM	PBM/PBM-008	Token				Token
+
+Pack Battles: Special Bond Card All-Out Advance	PBK	PBK/PBK-008	All	-	-	-	Token	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
+Pack Battles #2: Special Bond Card All-Out Advance	PBK	PBK/PBK-009	All	-	-	-	Token	-	-	-	|SPEC| Play this card in your Bond Area, to start the game.	Bonds of Heroes |BOND| |ACT| [Remove this card from the game] Flip all of your Bond cards face-up.	-	This card is only usable in All-Out Advance Pack Battles. If this card is removed from the Bond Area, remove it from the game.	
+
 PurpleToken2	Token	Token/PurpleToken2	Token				Token
 RedToken	Token	Token/RedToken	Token				Token
 RedToken2	Token	Token/RedToken2	Token				Token
