@@ -1,4 +1,6 @@
-CipherCustoms 20261231plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	642598plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
+CipherCustoms 20261231
+plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	642598
+plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
 plugins/CipherCustoms/plugininfo.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/plugininfo.txt	341791
 plugins/CipherCustoms/uninstall.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/uninstall.txt	25509
 plugins/CipherCustoms/defaultchat.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/defaultchat.txt	14975
