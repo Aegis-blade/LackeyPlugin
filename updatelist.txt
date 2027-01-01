@@ -13,6 +13,7 @@ plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blad
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611773
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611773
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611773
+plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611773
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	621189
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01	613572
 plugins/CipherCustoms/sets/BB01.txt	613572
