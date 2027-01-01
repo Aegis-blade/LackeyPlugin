@@ -1,11 +1,11 @@
 <version>
 
-<lastupdateYYMMDD>261212</lastupdateYYMMDD>
+<lastupdateYYMMDD>261231</lastupdateYYMMDD>
 
 <versionurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt</versionurl>
 
 <updateurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/updatelist.txt</updateurl>
 
-<message>picture testing2</message>
+<message>added setBB01</message>
 
 </version>
