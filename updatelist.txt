@@ -1,6 +1,4 @@
-CipherCustoms	12-12-26
-plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	31247
-plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
+CipherCustoms 20261231plugins/CipherCustoms/version.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/version.txt	642598plugins/CipherCustoms/formats.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/formats.txt	348907
 plugins/CipherCustoms/plugininfo.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/plugininfo.txt	341791
 plugins/CipherCustoms/uninstall.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/uninstall.txt	25509
 plugins/CipherCustoms/defaultchat.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/defaultchat.txt	14975
@@ -10,6 +8,7 @@ plugins/CipherCustoms/sets/specials-tokens.txt	https://raw.githubusercontent.com
 
 
 
+plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	611773
 plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	642598
 plugins/CipherCustoms/decks/1_War_of_Shadows_Starter.dek	https://dl.dropboxusercontent.com/s/8zsve09eyozs03q/1_War_of_Shadows_Starter.dek	376788
 plugins/CipherCustoms/decks/2_Awakening_Starter.dek	https://dl.dropboxusercontent.com/s/6opm22ydt9zjou6/2_Awakening_Starter.dek	389591
