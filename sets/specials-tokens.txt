@@ -83,3 +83,19 @@ Flier2	Token	Token/2Flier	Token				Token
 Flier3	Token	Token/3Flier	Token				Token
 Flier4	Token	Token/4Flier	Token				Token
 Flier5	Token	Token/5Flier	Token				Token
+
+Melee1	Token	Token/1Melee	Token				Token
+Melee2	Token	Token/2Melee	Token				Token
+Melee3	Token	Token/3Melee	Token				Token
+Melee4	Token	Token/4Melee	Token				Token
+Melee5	Token	Token/5Melee	Token				Token
+
+Ranged1	Token	Token/1Ranged	Token				Token
+Ranged2	Token	Token/2Ranged	Token				Token
+Ranged3	Token	Token/3Ranged	Token				Token
+Ranged4	Token	Token/4Ranged	Token				Token
+Ranged5	Token	Token/5Ranged	Token				Token
+
+Mirage	Token	Token/Mirage	Token				Token
+Evil	Token	Token/Evil	Token				Token
+Dragon5	Token	Token/5Dragon	Token				Token
