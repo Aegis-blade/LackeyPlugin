@@ -6,6 +6,6 @@
 
 <updateurl>https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/updatelist.txt</updateurl>
 
-<message>added setBB01</message>
+<message>added setAB01</message>
 
 </version>
