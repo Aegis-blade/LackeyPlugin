@@ -9,6 +9,7 @@ plugins/CipherCustoms/sets/official-cards.txt	https://raw.githubusercontent.com/
 plugins/CipherCustoms/sets/specials-tokens.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/specials-tokens.txt	849466
 
 
+plugins/CipherCustoms/sets/BB01.txt	613572
 plugins/CipherCustoms/sets/BB01.txt	613572plugins/CipherCustoms/sets/BB01.txt	https://raw.githubusercontent.com/Aegis-blade/LackeyPlugin/refs/heads/master/sets/BB01.txt	628252
 
 plugins/CipherCustoms/decks/1_War_of_Shadows_Starter.dek	https://dl.dropboxusercontent.com/s/8zsve09eyozs03q/1_War_of_Shadows_Starter.dek	376788
